@@ -21,13 +21,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CTKCNDP",
-            url: "https://github.com/michaelleechoicetech/CNDPSDK-iOS/releases/download/v1.1.127/CTKCNDP.xcframework.zip",
-            checksum: "352e875ca1b93a71991c324af3d26dbf047515b20639f6457ea8d33d605e87f7"
+            url: "https://github.com/michaelleechoicetech/CNDPSDK-iOS/releases/download/v1.1.128/CTKCNDP.xcframework.zip",
+            checksum: "3ef383f958299ca697cfe6038ef5caf764a446193c2704a69257e89cd42ad2b2"
         ),
         .binaryTarget(
             name: "CTKCNDP_Universal",
-            url: "https://github.com/michaelleechoicetech/CNDPSDK-iOS/releases/download/v1.1.127/CTKCNDP_Universal.xcframework.zip",
-            checksum: "ed035f715950ef6b788be27ea03c410f3177a380a92383800e9a7519ef9fe85a"
+            url: "https://github.com/michaelleechoicetech/CNDPSDK-iOS/releases/download/v1.1.128/CTKCNDP_Universal.xcframework.zip",
+            checksum: "0887df5c7252dc953176176791b6654dbc7ba0ab4f87b35fb7d38d87ec75b2ff"
         )
     ]
 )
